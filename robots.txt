@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://dentistfyh.github.io/sitemap.xml
